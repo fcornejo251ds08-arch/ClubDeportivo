@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===================== Textos Renovados con Sinónimos ===================== -->
+    <string name="app_name">Gestión Deportiva Elite</string>
+    <string name="nav_inicio">Panel Principal</string>
+    <string name="nav_personas">Integrantes</string>
+    <string name="nav_usuarios">Credenciales</string>
+    <string name="nav_perfil">Mi Cuenta</string>
+    <string name="cd_volver">Regresar</string>
+    <string name="cd_foto">Fotografía del integrante</string>
+    <string name="cd_escudo">Logotipo institucional</string>
+    <string name="login_titulo">Acceso al Sistema</string>
+    <string name="login_subtitulo">Identifíquese con su correo electrónico autorizado</string>
+    <string name="hint_email">Correo corporativo</string>
+    <string name="hint_password">Clave secreta</string>
+    <string name="btn_ingresar">Iniciar Sesión</string>
+    <string name="link_olvide">¿Problemas para acceder?</string>
+    <string name="error_cuenta_inactiva">Su cuenta se encuentra inactiva. Comuníquese con la administración.</string>
+    <string name="error_credenciales">Credenciales erróneas. Verifique su correo y clave.</string>
+    <string name="hint_buscar">Filtrar por nombres, apellidos o DNI</string>
+    <string name="tab_todos">General</string>
+    <string name="tab_jugadores">Deportistas</string>
+    <string name="tab_delegados">Representantes</string>
+    <string name="chip_activos">Vigentes</string>
+    <string name="chip_inactivos">Suspendidos</string>
+    <string name="chip_posicion">Demarcación</string>
+    <string name="vacio_titulo">No existen registros activos en este momento</string>
+    <string name="vacio_accion">Añadir integrante</string>
+    <string name="error_titulo">Incidencia al procesar los datos</string>
+    <string name="reintentar">Reintentar conexión</string>
+    <string name="cd_nueva_persona">Nuevo integrante</string>
+    <string name="detalle_titulo">Expediente del integrante</string>
+    <string name="sec_datos">Información personal</string>
+    <string name="lbl_dni">Documento (DNI)</string>
+    <string name="lbl_nacimiento">Fecha de nacimiento</string>
+    <string name="lbl_edad">Años cumplidos</string>
+    <string name="sec_jugador">Perfil de Competencia</string>
+    <string name="lbl_posicion">Posición habitual</string>
+    <string name="sec_delegado">Perfil de Representación</string>
+    <string name="lbl_telefono">Número móvil</string>
+    <string name="lbl_correo">Correo de contacto</string>
+    <string name="btn_llamar">Marcar</string>
+    <string name="btn_whatsapp">Mensajería</string>
+    <string name="btn_correo">Escribir</string>
+    <string name="sec_acceso">Credenciales de Acceso</string>
+    <string name="lbl_email">Correo de usuario</string>
+    <string name="lbl_rol">Nivel de privilegios</string>
+    <string name="lbl_estado">Situación actual</string>
+    <string name="btn_crear_acceso">Otorgar acceso</string>
+    <string name="sin_acceso_aviso">Este integrante todavía no cuenta con autorización digital.</string>
+    <string name="menu_editar">Modificar ficha</string>
+    <string name="menu_desactivar">Suspender acceso</string>
+    <string name="form_titulo_nueva">Registrar integrante</string>
+    <string name="chk_jugador">Actúa como deportista</string>
+    <string name="chk_delegado">Actúa como representante</string>
+    <string name="hint_dni">Ingrese DNI</string>
+    <string name="hint_nombre">Ingrese nombres</string>
+    <string name="hint_apellidos">Ingrese apellidos</string>
+    <string name="hint_fecha">AAAA-MM-DD</string>
+    <string name="sw_activo">Vigente</string>
+    <string name="pos_portero">Arquero</string>
+    <string name="pos_defensa">Defensa central</string>
+    <string name="pos_medio">Mediocampista</string>
+    <string name="pos_delantero">Delantero</string>
+    <string name="btn_foto">Cámara o galería</string>
+    <string name="hint_telefono">999999999</string>
+    <string name="chk_crear_acceso">Generar credenciales automáticas</string>
+    <string name="aviso_menor">Menor de edad. Es obligatorio adjuntar autorización del apoderado.</string>
+    <string name="btn_guardar">Guardar cambios</string>
+    <string name="perfil_titulo">Mi Perfil Personal</string>
+    <string name="btn_cambiar_foto">Modificar imagen</string>
+    <string name="menu_cambiar_clave">Modificar contraseña</string>
+    <string name="menu_cerrar_sesion">Cerrar sesión actual</string>
+    <string name="usuario_titulo_nuevo">Nueva credencial</string>
+    <string name="hint_pass_inicial">Clave temporal</string>
+    <string name="helper_pass">Se solicitará cambio en la primera conexión</string>
+    <string name="rol_admin">ADMINISTRADOR</string>
+    <string name="rol_delegado">DELEGADO</string>
+    <string name="rol_jugador">DEPORTISTA</string>
+    <string name="sec_persona">Vínculo con integrante</string>
+    <string name="hint_buscar_persona">Buscar por documento o nombre</string>
+    <string name="chip_sin_persona">Cuenta técnica independiente</string>
+
+    <!-- Estados -->
+    <string name="estado_activo">Vigente</string>
+    <string name="estado_inactivo">Suspendido</string>
+
+    <!-- Login y contraseña -->
+    <string name="olvide_mensaje">Por motivos de seguridad, la clave secreta debe ser solicitada directamente a la administración general.</string>
+    <string name="aviso_clave_obligatoria">Por seguridad institucional, debe actualizar su clave temporal antes de continuar.</string>
+    <string name="hint_clave_actual">Clave actual</string>
+    <string name="hint_clave_nueva">Clave nueva</string>
+    <string name="hint_clave_confirmar">Confirmar clave nueva</string>
+    <string name="helper_clave">Mínimo 8 caracteres, combinando letras y números</string>
+    <string name="clave_actualizada">Clave modificada correctamente</string>
+    <string name="hint_pass_nueva_opcional">Clave nueva (opcional)</string>
+    <string name="helper_pass_opcional">Mantener en blanco para conservar la actual.</string>
+
+    <!-- Inicio -->
+    <string name="inicio_saludo">Hola, %1$s</string>
+    <string name="inicio_resumen">Métricas de integrantes activos</string>
+    <string name="inicio_jugadores">Deportistas</string>
+    <string name="inicio_delegados">Representantes</string>
+    <string name="inicio_menores">Menores de edad</string>
+    <string name="inicio_sin_acceso">Sin credenciales</string>
+
+    <!-- Personas -->
+    <string name="pos_todas">Todas las demarcaciones</string>
+    <string name="item_secundario">DNI %1$s · %2$d años</string>
+    <string name="edad_anios">%1$d años</string>
+    <string name="cd_tiene_acceso">Posee acceso digital</string>
+    <string name="form_titulo_editar">Actualizar integrante</string>
+    <string name="chk_consentimiento">Confirmo autorización legal del tutor o apoderado</string>
+    <string name="menu_activar">Reactivar</string>
+    <string name="confirmar_desactivar">%1$s quedará suspendido y perderá acceso al sistema. ¿Desea proceder?</string>
+    <string name="confirmar_activar">%1$s recuperará su vigencia en el sistema. ¿Desea proceder?</string>
+    <string name="foto_camara">Capturar cámara</string>
+    <string name="foto_galeria">Elegir galería</string>
+    <string name="foto_actualizada">Imagen actualizada</string>
+
+    <!-- Usuarios -->
+    <string name="usuario_titulo_editar">Editar credenciales</string>
+    <string name="usuarios_vacio">No hay credenciales registradas</string>
+    <string name="cd_nuevo_usuario">Nueva cuenta</string>
+    <string name="cuenta_tecnica">Cuenta técnica</string>
+    <string name="usuario_detalle">%1$s · %2$s</string>
+    <string name="persona_seleccionada">Integrante vinculado: %1$s</string>
+
+    <!-- Perfil -->
+    <string name="confirmar_cerrar_sesion">¿Desea finalizar la sesión actual?</string>
+
+    <!-- Mensajes generales -->
+    <string name="guardado_ok">Operación realizada con éxito</string>
+
+    <!-- Validaciones y errores -->
+    <string name="error_requerido">Campo indispensable</string>
+    <string name="error_email">Formato de correo inválido</string>
+    <string name="error_email_repetido">Ya existe otra cuenta registrada con este correo</string>
+    <string name="error_dni">El documento debe contener exactamente 8 dígitos</string>
+    <string name="error_dni_repetido">Ya existe un registro con este número de documento</string>
+    <string name="error_fecha">Verifique la fecha ingresada</string>
+    <string name="error_telefono">Número telefónico inválido (9 dígitos)</string>
+    <string name="error_tipo_persona">Seleccione al menos una categoría de participación</string>
+    <string name="error_posicion">Especifique la demarcación del deportista</string>
+    <string name="error_consentimiento">Imprescindible para menores de edad</string>
+    <string name="error_clave_debil">Mínimo 8 caracteres con letras y dígitos</string>
+    <string name="error_clave_igual">La nueva clave debe ser diferente a la anterior</string>
+    <string name="error_clave_no_coincide">Las claves no coinciden</string>
+    <string name="error_clave_actual">La clave actual es incorrecta</string>
+    <string name="error_rol">Seleccione un nivel de acceso</string>
+    <string name="error_cuenta_tecnica">Solo un ADMINISTRADOR puede operar sin integrante vinculado</string>
+    <string name="error_persona_requerida">Seleccione un integrante o marque cuenta técnica</string>
+    <string name="error_rol_jugador">El integrante seleccionado no está registrado como deportista</string>
+    <string name="error_rol_delegado">El integrante seleccionado no está registrado como representante</string>
+    <string name="error_desactivar_propio">No está permitido suspender su propia cuenta activa</string>
+    <string name="error_no_encontrado">El registro solicitado ya no está disponible</string>
+    <string name="error_sin_app">Aplicación no disponible para esta acción</string>
+    <string name="error_sin_camara">Dispositivo sin sensor fotográfico operativo</string>
+    <string name="error_foto">Fallo al almacenar la imagen</string>
+    <string name="error_bd_titulo">Error en el motor de base de datos</string>
+    <string name="error_generico">Se produjo un inconveniente. Intente nuevamente.</string>
+    <string name="nav_equipos">Equipos e Inscripciones</string>
+    <string name="equipos_titulo">Gestión de Equipos y Torneos</string>
+    <string name="btn_inscribir">Inscribir Equipo</string>
+    <string name="hint_nombre_equipo">Nombre del Equipo</string>
+    <string name="hint_dni_delegado">DNI del Delegado (Representante)</string>
+    <string name="hint_denominacion_campeonato">Nombre del Campeonato</string>
+    <string name="hint_temporada">Temporada (ej. 2026-I)</string>
+    <string name="hint_anio">Año</string>
+</resources>

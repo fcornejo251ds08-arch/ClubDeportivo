@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema Rojo LED (Neon LED Red) -->
+    <color name="club_primary">#E50914</color>
+    <color name="club_on_primary">#FFFFFF</color>
+    <color name="club_primary_container">#FFDADA</color>
+    <color name="club_on_primary_container">#500003</color>
+
+    <color name="club_secondary">#FF334B</color>
+    <color name="club_on_secondary">#FFFFFF</color>
+    <color name="club_secondary_container">#FFD9DE</color>
+    <color name="club_on_secondary_container">#3B0008</color>
+
+    <color name="club_surface">#FFFFFF</color>
+    <color name="club_background">#FFF8F8</color>
+    <color name="club_on_surface">#201A1A</color>
+    <color name="club_surface_variant">#F2DDDD</color>
+    <color name="club_on_surface_variant">#524343</color>
+    <color name="club_surface_container">#FAEEEE</color>
+    <color name="club_outline">#857373</color>
+    <color name="club_outline_variant">#D7C1C1</color>
+
+    <color name="club_error">#BA1A1A</color>
+    <color name="club_on_error">#FFFFFF</color>
+    <color name="club_error_container">#FFDAD6</color>
+    <color name="club_on_error_container">#410002</color>
+</resources>
